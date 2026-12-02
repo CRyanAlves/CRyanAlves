@@ -6,7 +6,7 @@
 
 Aplicações de ponta a ponta: interfaces, APIs, dados e testes.
 
-[![GitHub principal](https://img.shields.io/badge/GitHub-CRyanAlves-181717?style=flat-square&logo=github)](https://github.com/CRyanAlves) [![Outra conta](https://img.shields.io/badge/GitHub-RyanZiros-181717?style=flat-square&logo=github)](https://github.com/RyanZiros) [![Disponível para oportunidades](https://img.shields.io/badge/Disponível_para-oportunidades-166534?style=flat-square)](https://github.com/CRyanAlves?tab=repositories)
+[![GitHub principal](https://img.shields.io/badge/GitHub-CRyanAlves-181717?style=flat-square&logo=github)](https://github.com/CRyanAlves) [![Disponível para oportunidades](https://img.shields.io/badge/Disponível_para-oportunidades-166534?style=flat-square)](https://github.com/CRyanAlves?tab=repositories)
 
 </div>
 
@@ -16,7 +16,7 @@ Sou Ryan Alves, desenvolvedor com atuação em aplicações web e mobile. Trabal
 
 Meus projetos e contribuições incluem localização por mapas, acompanhamento de hábitos, gestão de barbearias e sistemas acadêmicos. Tenho interesse especial em regras de negócio, interfaces responsivas, autenticação e testes automatizados.
 
-**Estou aberto a oportunidades de desenvolvimento e colaboração.** Minhas contribuições estão distribuídas entre as contas [CRyanAlves](https://github.com/CRyanAlves) e [RyanZiros](https://github.com/RyanZiros).
+**Estou aberto a oportunidades de desenvolvimento e colaboração.**
 
 ## Tecnologias que utilizo
 
@@ -56,7 +56,7 @@ Contribuição em equipe para um protótipo acadêmico de bem-estar corporativo,
 
 ### Barber Pro · Gestão de barbearias
 
-Contribuições realizadas pela conta **RyanZiros** em um aplicativo mobile de gestão de atendimentos, agenda e produtos.
+Contribuições em um aplicativo mobile de gestão de atendimentos, agenda e produtos.
 
 - Configuração de horários por dia da semana, múltiplas pausas e duração dos atendimentos na agenda.
 - Evolução do módulo de produtos com edição, preço de custo, estoque mínimo e indicadores de estoque.
