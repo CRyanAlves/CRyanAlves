@@ -25,7 +25,7 @@ Minha experiência reúne soluções de gestão empresarial, bem-estar, logísti
 | **Sistemas de gestão** | Contribuições em ERP, CRM e PCP no contexto da ERS: integração de cadastros entre sistemas, fluxos comerciais, produção, estoque e rastreabilidade. |
 | **Plataformas corporativas** | Evolução de interfaces, dashboards, onboarding e permissões por perfil em soluções como MOOD e WorkWell. |
 | **Logística e aplicações móveis** | Desenvolvimento de funcionalidades no sistema e no aplicativo de entregadores da NAFÉ, com geolocalização, organização de rotas, acompanhamento de entregas e registro de ocorrências; experiência também em gestão de agenda e produtos. |
-| **Videomonitoramento e redes** | Experiência com C# em integrações de câmeras com Avigilon Unity, configuração de câmeras e protocolos de rede em ambiente de prefeitura. |
+| **Videomonitoramento e redes** | Integrações de câmeras com Avigilon Unity em C# e infraestrutura de conectividade para videomonitoramento em ambiente de prefeitura: provisionamento de ONUs em redes GPON, geração de configurações com PowerShell, validação e aplicação na OLT, restauração de configurações e definição de VLANs nas ONUs. |
 | **Automação e controle de acesso** | Experiência em automações de catracas em ambiente escolar. |
 
 ## Tecnologias e ferramentas
@@ -38,7 +38,7 @@ Minha experiência reúne soluções de gestão empresarial, bem-estar, logísti
 | Mobile | React Native, Expo e Jetpack Compose |
 | Dados | PostgreSQL, Prisma, JPA/Hibernate e migrações de banco |
 | Qualidade e colaboração | Playwright, Jest, Vitest, Git, GitHub e revisão por pull requests |
-| Equipamentos e infraestrutura | Avigilon Unity, configuração de câmeras, redes e automação de catracas |
+| Equipamentos e infraestrutura | Avigilon Unity, ONUs, OLTs, GPON, VLANs, PowerShell e automação de catracas |
 
 ## Projetos públicos
 
